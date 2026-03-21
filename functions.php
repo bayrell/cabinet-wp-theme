@@ -69,6 +69,14 @@ add_action("init", function(){
 
 
 /**
+ * Init modules
+ */
+add_filter("baylang_modules", function($modules){
+	return array_merge($modules, ["cabinet"]);
+});
+
+
+/**
  * Filter sitemap
  */
 add_filter("wp_sitemaps_add_provider", function($provider, $name){

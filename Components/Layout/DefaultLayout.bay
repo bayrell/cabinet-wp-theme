@@ -2,18 +2,37 @@
 
 <use name="App.Components.Blocks.Footer" component="true" />
 <use name="App.Components.Blocks.Header" component="true" />
+<use name="Runtime.Cabinet.Components.Blocks.CabinetMenu" component="true" />
+<use name="Runtime.Cabinet.Models.Menu" />
 
 <style>
+.cabinet_layout{
+	--font-size: 14px;
+	--font-input-size: 14px;
+}
 </style>
 
 <template>
-	<div class="layout_default">
-		<Header />
-		<div class="layout_content">
-			%render this.renderCurrentPage();
-		</div>
-		<Footer />
+	<div class="cabinet_layout">
+		<CabinetMenu menu={{ this.cabinet_menu }} profile={{ this.cabinet_profile }} />
+		%render this.renderCurrentPage();
 	</div>
 </template>
+
+<script>
+
+/**
+ * Returns task menu
+ */
+computed Menu cabinet_menu() => this.layout.get("cabinet_menu");
+
+
+/**
+ * Returns profile menu
+ */
+computed Menu cabinet_profile() => this.layout.get("cabinet_profile");
+
+
+</script>
 
 </class>

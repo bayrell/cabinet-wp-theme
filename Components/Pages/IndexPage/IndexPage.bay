@@ -5,8 +5,8 @@
 
 <style>
 .main_section{
-	padding-top: calc(2 * var(--space));
-	padding-bottom: calc(2 * var(--space));
+	padding-top: 100px;
+	padding-bottom: 100px;
 	background-position: center top;
 	background-repeat: no-repeat;
 	background-size: cover;
@@ -16,8 +16,7 @@
 <template>
 	<div class="main_page">
 		<Section class="main_section">
-			<h1 class="page_title">Index page</h1>
-			<div class="page_text">Clear project</div>
+			<h1 class="page_title">Cabinet</h1>
 		</Section>
 	</div>
 </template>

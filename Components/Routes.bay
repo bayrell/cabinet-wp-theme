@@ -4,7 +4,9 @@
 
 namespace App.Components;
 
+use Runtime.Cabinet.CabinetMiddleware;
 use Runtime.Web.BaseRoute;
+use Runtime.Web.Middleware;
 use Runtime.Web.RedirectResponse;
 use Runtime.Web.RenderContainer;
 use Runtime.Web.RouteAction;
@@ -19,7 +21,16 @@ class Routes extends BaseRoute
 	 * Returns layout name
 	 */
 	static string getLayoutName() => "default";
-
+	
+	
+	/**
+	 * Returns middleware
+	 */
+	static Vector<Middleware> getMiddleware() =>
+	[
+		new CabinetMiddleware(),
+	];
+	
 
 	/**
 	 * Returns routes
